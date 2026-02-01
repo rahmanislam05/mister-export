@@ -1,0 +1,9 @@
+{
+    "editor.fontSize": 20,
+    "editor.formatOnSave": false,
+    "editor.wordWrap": "on",
+    "workbench.colorTheme": "Visual Studio Dark",
+    "editor.tabSize": 4,
+    "editor.mouseWheelZoom": true,
+    "terminal.integrated.fontSize": 20
+}
