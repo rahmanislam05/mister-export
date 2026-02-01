@@ -1,12 +1,17 @@
 header{
     display: flex;
     justify-content: space-between;
-    list-style: none;
 
 }
 
-header a{
+header a ,li{
+    list-style: none;
     text-decoration: none;
     color: black;
+}
+
+.navli{
+    display: flex;
+    align-items: center;
     
 }
